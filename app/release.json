@@ -1,0 +1,10 @@
+{
+  "version": "1.4.3",
+  "date": "2026-12-10",
+  "notes": "app/releases/1.4.3.md",
+  "data_version": "1.0.0",
+  "upstream": {
+    "repository": "Gonie-Gonie/Gonie-Gonie.github.io",
+    "ref": "main"
+  }
+}

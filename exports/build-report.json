@@ -1,0 +1,19 @@
+{
+  "data_version": "1.0.0",
+  "counts": {
+    "projects": 12,
+    "software": 9,
+    "publications": 74,
+    "people": 35,
+    "awards": 12,
+    "board": 12,
+    "academic_activities": 6,
+    "patents": 1
+  },
+  "publication_types": {
+    "domestic-conference": 42,
+    "domestic-journal": 2,
+    "international-conference": 16,
+    "international-journal": 14
+  }
+}
