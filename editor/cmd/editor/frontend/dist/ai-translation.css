@@ -1,0 +1,91 @@
+.ai-translation-card {
+  max-width: 1440px;
+}
+
+.ai-translation-fields {
+  display: grid;
+  grid-template-columns: minmax(120px, .9fr) minmax(140px, 1.2fr) minmax(105px, .8fr) minmax(160px, 1.3fr);
+  align-items: start;
+  gap: 12px 16px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.ai-translation-key input {
+  width: 100%;
+}
+
+.ai-translation-options {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 420px) max-content;
+  align-items: end;
+  gap: var(--space-4);
+}
+
+.ai-translation-auto {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 36px;
+}
+
+.ai-translation-auto input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--color-accent);
+}
+
+.ai-translation-card .ai-translation-help,
+.ai-translation-status {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.ai-translation-help:empty {
+  display: none;
+}
+
+.ai-translation-storage {
+  grid-column: 1 / -1;
+}
+
+.ai-translation-storage a {
+  color: var(--color-accent);
+  text-underline-offset: 3px;
+}
+
+.ai-translation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.ai-translation-status:not(:empty) {
+  display: block;
+  margin-top: 10px;
+}
+
+.ai-translation-status[data-kind="error"] {
+  color: var(--color-danger);
+}
+
+@media (max-width: 940px) {
+  .ai-translation-fields {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .ai-translation-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

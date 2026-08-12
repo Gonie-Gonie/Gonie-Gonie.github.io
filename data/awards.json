@@ -1,0 +1,120 @@
+[
+  {
+    "date": "2026-12-03",
+    "organization_en": "",
+    "organization_ko": "국토안전관리원",
+    "title_en": "",
+    "title_ko": "국토안전관리원장 표창장 [그린리모델링 유공]",
+    "visible_in_CV": true
+  },
+  {
+    "date": "2026-10-23",
+    "organization_en": "Architectural Institute of Korea",
+    "organization_ko": "대한건축학회",
+    "pdf": "2026FW AIK 정윤지-5d7b14c8.pdf",
+    "publication_id": "aik-202610-replicative-and-predictive",
+    "title_en": "Best Presentation Paper Award, 2026 AIK Autumn Conference",
+    "title_ko": "2026년 추계학술발표대회 우수발표논문상",
+    "visible_in_CV": true
+  },
+  {
+    "date": "2026-10-23",
+    "organization_en": "Architectural Institute of Korea",
+    "organization_ko": "대한건축학회",
+    "pdf": "2026FW AIK 이승주.pdf",
+    "publication_id": "aik-202610-improving-the-usability",
+    "title_en": "Best Presentation Paper Award, 2026 AIK Autumn Conference",
+    "title_ko": "2026년 추계학술발표대회 우수발표논문상",
+    "visible_in_CV": true
+  },
+  {
+    "date": "2025-04-25",
+    "organization_en": "Architectural Institute of Korea",
+    "organization_ko": "대한건축학회",
+    "pdf": "수상-202504AIK.pdf",
+    "publication_id": "aik-202504-development-of-a",
+    "title_en": "Best Presentation Paper Award, 2025 AIK Spring Conference",
+    "title_ko": "2025년 춘계 학술발표대회 우수발표논문상",
+    "visible_in_CV": true
+  },
+  {
+    "date": "2024-11-15",
+    "organization_en": "Korean Institute of Architectural Sustainable Environment and Building Systems",
+    "organization_ko": "한국건축친환경설비학회",
+    "pdf": "수상-202411KIAEBS.pdf",
+    "publication_id": "kiaebs-202411-optimal-control-of",
+    "title_en": "Best Paper Presentation Award, 2024 KIAEBS Autumn Conference",
+    "title_ko": "2024년 추계학술발표대회 우수논문발표상",
+    "visible_in_CV": true
+  },
+  {
+    "date": "2024-10-25",
+    "organization_en": "Architectural Institute of Korea",
+    "organization_ko": "대한건축학회",
+    "pdf": "수상-202410AIK.pdf",
+    "publication_id": "aik-202410-building-a-co2",
+    "title_en": "Best Presentation Paper Award, 2024 AIK Autumn Conference",
+    "title_ko": "2024년 추계 학술발표대회 우수발표논문상",
+    "visible_in_CV": true
+  },
+  {
+    "date": "2022-10-28",
+    "organization_en": "Architectural Institute of Korea",
+    "organization_ko": "대한건축학회",
+    "pdf": "수상-202210AIK.pdf",
+    "publication_id": "aik-202210-estimation-of-chiller",
+    "title_en": "Best Presentation Paper Award, 2022 AIK Autumn Conference",
+    "title_ko": "2022년 추계 학술발표대회 우수발표논문상",
+    "visible_in_CV": true
+  },
+  {
+    "date": "2022-04-29",
+    "organization_en": "Architectural Institute of Korea",
+    "organization_ko": "대한건축학회",
+    "pdf": "수상-우수졸업논문전(석사).pdf",
+    "thesis_id": "thesis-stochastic-daylight-prediction-and-lighting-control",
+    "title_en": "Encouragement Award (Master’s Division), 18th Excellent Graduation Thesis Competition",
+    "title_ko": "제18회 우수졸업논문전 석사부문 장려상",
+    "visible_in_CV": true
+  },
+  {
+    "date": "2021-10-29",
+    "organization_en": "Architectural Institute of Korea",
+    "organization_ko": "대한건축학회",
+    "pdf": "수상-202110AIK.pdf",
+    "publication_id": "aik-202110-electric-lighting-control",
+    "title_en": "Best Presentation Paper Award, 2021 AIK Autumn Conference",
+    "title_ko": "2021년 추계학술발표대회 우수발표논문상",
+    "visible_in_CV": true
+  },
+  {
+    "date": "2021-04-23",
+    "organization_en": "Architectural Institute of Korea",
+    "organization_ko": "대한건축학회",
+    "pdf": "수상-202104AIK.pdf",
+    "publication_id": "aik-202104-real-time-model",
+    "title_en": "Best Presentation Paper Award, 2021 AIK Spring Conference",
+    "title_ko": "2021년 춘계학술발표대회 우수발표논문상",
+    "visible_in_CV": true
+  },
+  {
+    "date": "2020-11-20",
+    "organization_en": "Korean Institute of Architectural Sustainable Environment and Building Systems",
+    "organization_ko": "한국건축친환경설비학회",
+    "pdf": "수상-202011KIAEBS_1-911c0d3c.pdf",
+    "publication_id": "kiaebs-202011-prediction-of-illuminance",
+    "title_en": "Best Paper Presentation Award, 2020 KIAEBS Autumn Conference",
+    "title_ko": "2020년 추계학술발표대회 우수논문발표상",
+    "visible_in_CV": true
+  },
+  {
+    "date": "2020-11-20",
+    "organization_en": "Korean Institute of Architectural Sustainable Environment and Building Systems",
+    "organization_ko": "한국건축친환경설비학회",
+    "pdf": "수상-202011KIAEBS_2.PDF",
+    "publication_id": "kiaebs-202011-development-of-energyplus",
+    "title_en": "Best Paper Presentation Award, 2020 KIAEBS Autumn Conference",
+    "title_ko": "2020년 추계학술발표대회 우수논문발표상",
+    "visible_in_CV": true
+  }
+]
