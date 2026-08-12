@@ -1,0 +1,505 @@
+{
+  "certifications": [
+    {
+      "date": "2023-12-08",
+      "issuer_en": "Korea Energy Agency",
+      "issuer_ko": "한국에너지공단",
+      "name_en": "Building Energy Assessor",
+      "name_ko": "건축물에너지평가사",
+      "visible_in_CV": true
+    },
+    {
+      "date": "2023-06-09",
+      "issuer_en": "Human Resources Development Service of Korea",
+      "issuer_ko": "한국산업인력공단",
+      "name_en": "Engineer HVAC and Refrigerating Machinery",
+      "name_ko": "공조냉동기계기사",
+      "visible_in_CV": true
+    },
+    {
+      "date": "2021-12-24",
+      "issuer_en": "Human Resources Development Service of Korea",
+      "issuer_ko": "한국산업인력공단",
+      "name_en": "Craftsman Bartender",
+      "name_ko": "조주기능사",
+      "visible_in_CV": false
+    },
+    {
+      "date": "2020-05-29",
+      "issuer_en": "The Korea Chamber of Commerce and Industry",
+      "issuer_ko": "대한상공회의소",
+      "name_en": "Secretarial Administrator, Level I",
+      "name_ko": "비서 1급",
+      "visible_in_CV": false
+    },
+    {
+      "date": "2020-04-24",
+      "issuer_en": "The Korea Chamber of Commerce and Industry",
+      "issuer_ko": "대한상공회의소",
+      "name_en": "Computer Specialist in Spreadsheet \u0026 Database, Level I",
+      "name_ko": "컴퓨터활용능력 1급",
+      "visible_in_CV": false
+    },
+    {
+      "date": "2019-12-20",
+      "issuer_en": "Human Resources Development Service of Korea",
+      "issuer_ko": "한국산업인력공단",
+      "name_en": "Engineer Architecture",
+      "name_ko": "건축기사",
+      "visible_in_CV": true
+    }
+  ],
+  "contact": {
+    "email": "hyeonggon.jo@snu.ac.kr",
+    "github": "https://github.com/Gonie-Gonie",
+    "linkedin": "https://www.linkedin.com/in/hyeong-gon-jo/",
+    "orcid": "https://orcid.org/0009-0004-8821-275X",
+    "scholar": "https://scholar.google.co.kr/citations?user=lqUvlaYAAAAJ\u0026hl=ko"
+  },
+  "education": [
+    {
+      "advisor_en": "Prof. Cheol-Soo Park",
+      "advisor_ko": "박철수 교수님",
+      "degree_en": "Ph.D. in Architecture and Architectural Engineering",
+      "degree_ko": "건축학과 공학박사",
+      "end_date": "2026-02-25",
+      "gpa": {
+        "max": 4.3,
+        "value": 3.64
+      },
+      "id": "thesis-simplified-dynamic-building-energy-simulation-for-design-decision-making",
+      "institution_en": "Seoul National University",
+      "institution_ko": "서울대학교",
+      "start_date": "2022-03-01",
+      "thesis_en": "Simplified dynamic building energy simulation for design decision-making\n",
+      "thesis_ko": "설계단계 의사결정 지원을 위한 동적 시뮬레이션 도구 단순화 방법",
+      "thesis_url": "https://dcollection.snu.ac.kr/public_resource/pdf/000000193504_20261006112038.pdf",
+      "visible_in_CV": true
+    },
+    {
+      "advisor_en": "Prof. Cheol-Soo Park",
+      "advisor_ko": "박철수 교수님",
+      "degree_en": "M.S. in Architecture and Architectural Engineering",
+      "degree_ko": "건축학과 공학석사",
+      "end_date": "2022-02-25",
+      "gpa": {
+        "max": 4.3,
+        "value": 4.02
+      },
+      "id": "thesis-stochastic-daylight-prediction-and-lighting-control",
+      "institution_en": "Seoul National University",
+      "institution_ko": "서울대학교",
+      "start_date": "2020-03-01",
+      "thesis_en": "Stochastic Daylight Prediction and Lighting Control",
+      "thesis_ko": "확률적 자연채광 모델 및 전기조명 제어",
+      "thesis_url": "https://dcollection.snu.ac.kr/public_resource/pdf/000000170796_20261006111936.pdf",
+      "visible_in_CV": true
+    },
+    {
+      "advisor_en": "",
+      "advisor_ko": "",
+      "degree_en": "B.S. in Architecture and Architectural Engineering",
+      "degree_ko": "건축학과 공학사",
+      "end_date": "2020-02-26",
+      "gpa": {
+        "max": 4.3,
+        "value": 3.29
+      },
+      "institution_en": "Seoul National University",
+      "institution_ko": "서울대학교",
+      "start_date": "2016-03-01",
+      "thesis_en": "",
+      "thesis_ko": "",
+      "visible_in_CV": true
+    }
+  ],
+  "experience": [
+    {
+      "end_date": "",
+      "institution_en": "Seoul National University R\u0026DB Foundation",
+      "institution_ko": "서울대학교 산학협력단",
+      "start_date": "2026-05-01",
+      "title_en": "Postdoctoral Researcher",
+      "title_ko": "연수연구원",
+      "visible_in_CV": true
+    }
+  ],
+  "identity": {
+    "affiliation_en": "Department of Architecture and Architectural Engineering, College of Engineering, Seoul National University, Building Simulation Lab",
+    "affiliation_ko": "서울대학교 공과대학 건축학과, 건축에너지연구실",
+    "location_en": "Building 39, Room 418, Seoul National University, 1 Gwanak-ro, Gwanak-gu, Seoul",
+    "location_ko": "서울대학교 39동 418호, 서울특별시 관악구 관악로 1",
+    "name_en": "Hyeong-Gon Jo",
+    "name_ko": "조형곤"
+  },
+  "intro": {
+    "short_en": "I majored in architectural engineering at Seoul National University and earned a PhD from the university’s graduate school, where I conducted research on building environment and energy. During my graduate studies, I researched the modeling and optimal control of systems such as daylighting, air handling units, and chillers, as well as the planning and ex-post evaluation of Green Remodeling projects and the development of simulation tools. EnergyStudio, a simplified dynamic simulation tool and the subject of my doctoral dissertation, is scheduled to be designated as the sole tool available for use in the mandatory Green Remodeling program for public buildings. I am currently working on its maintenance and supporting the development of a legislative framework for the program. I am also interested in developing tools using LLMs and expanding the building energy simulation ecosystem.",
+    "short_ko": "서울대학교에서 건축공학을 전공하고 동대학원에서 건축환경, 에너지 연구를 수행하여 박사학위를 받았다. 대학원 재학기간, 자연채광, 공조기, 냉동기 등 설비시스템의 모델링 및 최적제어 연구와, 그린리모델링 사업의 계획, 사후평가, 시뮬레이션 도구 개발 연구를 수행하였다. 박사과정 학위논문 주제이기도 한 간소화 동적 시뮬레이션 도구 EnergyStudio는 공공건축물 그린리모델링 의무화 사업시 사용 가능한 도구로 단독 지정될 예정으로, 현재는 이를 위한 유지보수, 법제화 체계 지원 등에 힘쓰고 있다. 또한, LLM을 활용한 도구 개발 및 건물 에너지 시뮬레이션 생태계 확장에도 관심을 두고 있다.  "
+  },
+  "patents": [
+    {
+      "applicant_en": "",
+      "applicant_ko": "서울대학교 산학협력단",
+      "application_date": "2025-04-29",
+      "application_number": "10-2025-0056379",
+      "inventor_ids": [
+        "mun-jy",
+        "jo-hg",
+        "park-cs"
+      ],
+      "publication_date": "",
+      "publication_number": "",
+      "registration_date": "",
+      "registration_number": "",
+      "title_en": "",
+      "title_ko": "신경망 결합 상태 공간 방정식 예측 모델 및 예측 모델을 이용한 건물 제어 시스템",
+      "type": "domestic",
+      "url": "",
+      "visible_in_CV": true
+    }
+  ],
+  "profile_card": {
+    "credentials": [
+      {
+        "name_en": "Ph.D. in Engineering",
+        "name_ko": "공학박사"
+      },
+      {
+        "name_en": "Building Energy Assessor",
+        "name_ko": "건축물에너지평가사"
+      }
+    ],
+    "media": {
+      "src": "profile-00703281f01f.jpg",
+      "type": "image"
+    },
+    "title_en": "Postdoctoral Associate",
+    "title_ko": "박사후연구원"
+  },
+  "scholarships": [
+    {
+      "amount": {
+        "currency": "KRW",
+        "value": 56480000
+      },
+      "name_en": "BrainKorea21 Four",
+      "name_ko": "4단계BK21장학금",
+      "period_en": "2022–2025 (8 semesters)",
+      "period_ko": "2022–2025 (8학기)",
+      "summary_en": "",
+      "summary_ko": "",
+      "visible_in_CV": true
+    },
+    {
+      "amount": {
+        "currency": "KRW",
+        "value": 13911000
+      },
+      "name_en": "Hanssem deView Scholarship (now Taejae Student Research Scholarship)",
+      "name_ko": "한샘드뷰장학금 (現 태재학생연구장학금)",
+      "period_en": "2020–2021 (4 semesters)",
+      "period_ko": "2020–2021 (4학기)",
+      "summary_en": "Selection of research topics related to future cities and future housing, followed by six months of research and a presentation. 2020 research topic: Automated design of buildings to achieve target energy consumption using C-GAN artificial intelligence. 2021 research topic: Development of an AI-based automated design process to maintain a comfortable indoor lighting environment.",
+      "summary_ko": "미래도시 및 미래주거 관련 연구주제 선정, 6개월간 연구 후 발표. 2020년 연구주제: C-GAN 인공지능을 이용한 목표 에너지 소비량 달성 건축물 자동설계. 2021년 연구주제: 쾌적한 실내 빛환경 유지를 위한 인공지능 기반 설계 자동화 프로세스 개발.",
+      "visible_in_CV": true
+    },
+    {
+      "amount": {
+        "currency": "KRW",
+        "value": 1500000
+      },
+      "name_en": "SNU Architecture Alumni Scholarship",
+      "name_ko": "건축학과 동창회 장학금",
+      "period_en": "2019-05-21",
+      "period_ko": "2019-05-21",
+      "summary_en": "Recognition for contributions to collaboration with the Department of Architecture Alumni Association, including event planning, while serving as president of the Department of Architecture student council in 2018.",
+      "summary_ko": "2018년도 건축학과 학생회장 활동 과정 중 건축학과 동창회와의 협업(행사 기획 등)부분에 대한 공로",
+      "visible_in_CV": true
+    }
+  ],
+  "skills": [
+    {
+      "detail_en": "Building and HVAC simulation, data analysis, machine learning, and modular software development",
+      "detail_ko": "건물/HVAC 시뮬레이션, 데이터 분석, 기계학습, 외부 GUI 연동 모듈 개발",
+      "name": "Python",
+      "visible_in_CV": true
+    },
+    {
+      "detail_en": "Data analysis, machine learning, and plotting",
+      "detail_ko": "데이터 분석, 기계학습, 그래프 작도",
+      "name": "MATLAB",
+      "visible_in_CV": true
+    },
+    {
+      "detail_en": "Building energy modeling and simulation",
+      "detail_ko": "건물 에너지 모델링 및 시뮬레이션",
+      "name": "EnergyPlus",
+      "visible_in_CV": true
+    },
+    {
+      "detail_en": "Full-stack tool development with end-to-end AI assistance",
+      "detail_ko": "front-end 및 back-end를 포함하는 도구 개발 (AI 100% 활용)",
+      "name": "Rust / Go / C# / JavaScript / CSS / HTML",
+      "visible_in_CV": true
+    },
+    {
+      "detail_en": "Parametric 3D modeling and EnergyPlus integration",
+      "detail_ko": "파라메트릭 3D 모델링, EnergyPlus 연동",
+      "name": "Rhino / Grasshopper / ClimateStudio",
+      "visible_in_CV": true
+    },
+    {
+      "detail_en": "Document automation",
+      "detail_ko": "문서 자동화",
+      "name": "Latex",
+      "visible_in_CV": true
+    },
+    {
+      "detail_en": "Development project management and collaboration",
+      "detail_ko": "개발 프로젝트 관리, 협업",
+      "name": "Git / GitHub",
+      "visible_in_CV": true
+    }
+  ],
+  "teaching": [
+    {
+      "audience_en": "Department of Architecture, Seoul National University, Senior (4th-year undergraduate)",
+      "audience_ko": "서울대학교 건축학과, 학부 4학년",
+      "category": "guest",
+      "end_date": "2021-03-31",
+      "notes_en": [
+        "Methods for evaluating the luminous environment using daylight and electric lighting",
+        "How to use ClimateStudio (sDA, ASE, UDI, DGP, and sDG simulations)"
+      ],
+      "notes_ko": [
+        "자연채광 및 조명에 의한 빛환경 평가 방법",
+        "ClimateStudio 사용 방법 (sDA, ASE, UDI, DGP, sDG 시뮬레이션)"
+      ],
+      "start_date": "2021-03-24",
+      "title_en": "Architectural Environmental Design",
+      "title_ko": "건축환경설계",
+      "visible_in_CV": true
+    },
+    {
+      "audience_en": "Department of Architecture, Seoul National University, sophomore undergraduate student",
+      "audience_ko": "서울대학교 건축학과, 학부 2학년",
+      "category": "guest",
+      "end_date": "2022-04-15",
+      "notes_en": [
+        "Meaning of various daylighting metrics and approaches to linking them with decision-making",
+        "How to use ClimateStudio (sDA, ASE, UDI, DGP, and sDG simulations)"
+      ],
+      "notes_ko": [
+        "다양한 자연채광 지표의 의미와 의사결정 연계 방법",
+        "ClimateStudio 사용 방법  (sDA, ASE, UDI, DGP, sDG 시뮬레이션)"
+      ],
+      "start_date": "2022-03-19",
+      "title_en": "Basic Studio 3",
+      "title_ko": "기초스튜디오 3",
+      "visible_in_CV": true
+    },
+    {
+      "audience_en": "2025 Green Remodeling Talent Development Platform training coordinators, etc.",
+      "audience_ko": "'25년 그린리모델링 인재양성 플랫폼 교육담당자 등",
+      "category": "professional_training",
+      "end_date": "2026-02-24",
+      "location_en": "Samkyung Education Center, Seoul Station (Seoul)",
+      "location_ko": "서울역 삼경교육센터 (서울)",
+      "notes_en": [
+        "Introduction to the principles and process of EnergyStudio development",
+        "Hands-on practice in entering data for small buildings and running simulations (using EnergyStudio 1.2.4 and Excel spreadsheets)"
+      ],
+      "notes_ko": [
+        "EnergyStudio 개발 원리 및 과정 소개",
+        "소규모 건물 입력 및 시뮬레이션 실습 (EnergyStudio 1.2.4 및 엑셀 시트 활용)"
+      ],
+      "participant_count": 56,
+      "start_date": "2026-02-23",
+      "title_en": "Introduction to EnergyStudio and Hands-on Practice",
+      "title_ko": "EnergyStudio 소개 및 실습",
+      "visible_in_CV": true
+    },
+    {
+      "audience_en": "Department of Architecture, Seoul National University, fourth-year undergraduate student",
+      "audience_ko": "서울대학교 건축학과, 학부 4학년",
+      "category": "guest",
+      "end_date": "2022-04-06",
+      "notes_en": [
+        "Methods for evaluating the luminous environment under daylighting and electric lighting",
+        "How to use ClimateStudio (sDA, ASE, UDI, DGP, and sDG simulations)",
+        "Implementing lighting and solar shading control in Grasshopper (a Rhino 3D plugin) and linking it with ClimateStudio"
+      ],
+      "notes_ko": [
+        "자연채광 및 조명에 의한 빛환경 평가 방법",
+        "ClimateStudio 사용 방법  (sDA, ASE, UDI, DGP, sDG 시뮬레이션)",
+        "Grasshopper (Rhino 3D 플러그인) 에서 조명 및 일사조절장치 제어를 구현하고 ClimateStudio와 연계하는 방법"
+      ],
+      "start_date": "2022-03-30",
+      "title_en": "Architectural Environmental Design",
+      "title_ko": "건축환경설계",
+      "visible_in_CV": true
+    },
+    {
+      "audience_en": "Sophomore, Department of Architecture, Seoul National University",
+      "audience_ko": "서울대학교 건축학과, 학부 2학년",
+      "category": "guest",
+      "end_date": "2023-04-14",
+      "notes_en": [
+        "Meaning of various daylighting metrics and methods for linking them to decision-making",
+        "How to use ClimateStudio (sDA, ASE, UDI, DGP, sDG simulations)"
+      ],
+      "notes_ko": [
+        "다양한 자연채광 지표의 의미와 의사결정 연계 방법",
+        "ClimateStudio 사용 방법  (sDA, ASE, UDI, DGP, sDG 시뮬레이션)"
+      ],
+      "start_date": "2023-03-17",
+      "title_en": "Basic Studio 3",
+      "title_ko": "기초스튜디오 3",
+      "visible_in_CV": true
+    },
+    {
+      "audience_en": "Department of Architecture, Seoul National University, fourth-year undergraduate student",
+      "audience_ko": "서울대학교 건축학과, 학부 4학년",
+      "category": "guest",
+      "end_date": "2023-03-29",
+      "notes_en": [
+        "Methods for evaluating lighting environments with daylight and electric lighting",
+        "How to use ClimateStudio (sDA, ASE, UDI, DGP, sDG simulations)",
+        "How to implement lighting and shading device controls in Grasshopper (a Rhino 3D plugin) and integrate them with ClimateStudio"
+      ],
+      "notes_ko": [
+        "자연채광 및 조명에 의한 빛환경 평가 방법",
+        "ClimateStudio 사용 방법 (sDA, ASE, UDI, DGP, sDG 시뮬레이션)",
+        "Grasshopper (Rhino 3D 플러그인) 에서 조명 및 일사조절장치 제어를 구현하고 ClimateStudio와 연계하는 방법"
+      ],
+      "start_date": "2023-03-22",
+      "title_en": "Architectural Environmental Design",
+      "title_ko": "건축환경설계",
+      "visible_in_CV": true
+    },
+    {
+      "audience_en": "Korea Authority of Land \u0026 Infrastructure Safety, Green Remodeling consulting providers, etc.",
+      "audience_ko": "국토안전관리원, 그린리모델링 컨설팅 수행기관 등",
+      "category": "professional_training",
+      "end_date": "",
+      "location_en": "Architectural Institute of Korea Architecture Center (Seoul)",
+      "location_ko": "대한건축학회건축센터 (서울)",
+      "notes_en": [
+        "Introduction to the principles and process of EnergyStudio development",
+        "Hands-on practice in entering data for and simulating small buildings (EnergyStudio 1.2.4)"
+      ],
+      "notes_ko": [
+        "EnergyStudio 개발 원리 및 과정 소개",
+        "소규모 건물 입력 및 시뮬레이션 실습 (EnergyStudio 1.2.4)"
+      ],
+      "participant_count": 53,
+      "start_date": "2026-07-02",
+      "title_en": "EnergyStudio Introduction and Hands-on Practice",
+      "title_ko": "EnergyStudio 소개 및 실습",
+      "visible_in_CV": true
+    },
+    {
+      "audience_en": "Building Energy Assessor Association",
+      "audience_ko": "건축물에너지평가사협회",
+      "category": "professional_training",
+      "end_date": "",
+      "location_en": "Seongdong Ansim Commercial Building (Seoul)",
+      "location_ko": "성동안심상가빌딩 (서울)",
+      "notes_en": [
+        "EnergyStudio development principles and process, and algorithm training",
+        "EnergyStudio 2.0 hands-on practice",
+        "Discussion of challenges and ways to address them in field applications of Green Remodeling, and future directions for tool development"
+      ],
+      "notes_ko": [
+        "EnergyStudio 개발 원리 및 과정, 알고리즘 교육",
+        "EnergyStudio 2.0 실습",
+        "그린리모델링 현장 적용 시 이슈와 극복방안, 도구의 향후 발전 방향 토의"
+      ],
+      "participant_count": 9,
+      "start_date": "2026-09-11",
+      "title_en": "EnergyStudio Structure Training and Hands-on Practice, Discussion",
+      "title_ko": "EnergyStudio 구조 교육 및 실습, 토론",
+      "visible_in_CV": true
+    },
+    {
+      "audience_en": "Person in charge at the Green Remodeling Comprehensive Project Support Organization",
+      "audience_ko": "그린리모델링 종합사업지원 기관 담당자",
+      "category": "professional_training",
+      "end_date": "2029-09-30",
+      "location_en": "Seoul National University (Seoul)",
+      "location_ko": "서울대학교 (서울)",
+      "notes_en": [
+        "Hands-on practice with EnergyStudio 2.1"
+      ],
+      "notes_ko": [
+        "EnergyStudio 2.1 실습"
+      ],
+      "participant_count": 59,
+      "start_date": "2026-09-29",
+      "title_en": "Introduction to EnergyStudio and Hands-on Practice",
+      "title_ko": "EnergyStudio 소개 및 실습",
+      "visible_in_CV": true
+    },
+    {
+      "audience_en": "Ministry of Land, Infrastructure and Transport, Korea Authority of Land and Infrastructure Safety, Korea Real Estate Board",
+      "audience_ko": "국토부, 국토안전관리원, 한국부동산원",
+      "category": "professional_training",
+      "end_date": "",
+      "location_en": "Kolon Hotel, Gyeongju",
+      "location_ko": "코오롱 호텔 (경주)",
+      "notes_en": [
+        "Introduction to the principles and process of EnergyStudio development",
+        "Hands-on practice with data input and simulation for small buildings"
+      ],
+      "notes_ko": [
+        "EnergyStudio 개발 원리 및 과정 소개",
+        "소규모 건물 입력 및 시뮬레이션 실습"
+      ],
+      "participant_count": 80,
+      "start_date": "2026-01-15",
+      "title_en": "Green Remodeling Simulator Training and Hands-on Practice",
+      "title_ko": "EnergyStudio 소개 및 실습",
+      "visible_in_CV": true
+    },
+    {
+      "audience_en": "GR service providers involved in green remodeling of private buildings and green building, specialized consulting organizations, and building owners interested in Green Remodeling projects, among others.",
+      "audience_ko": " 민간건축물 그린리모델링과 녹색건축 관련 GR 사업자 및 건축주 등",
+      "category": "professional_training",
+      "end_date": "2026-07-30",
+      "location_en": "Kangwon National University (Chuncheon), Architectural Institute of Korea Architecture Center (Seoul), Yeram Talent Education Center (Daejeon), Chosun University (Gwangju), Pusan National University (Busan)",
+      "location_ko": "강원대학교 (춘천), 대한건축학회건축센터 (서울), 예람인재교육센터 (대전), 조선대학교 (광주), 부산대학교 (부산)",
+      "notes_en": [
+        "Demonstration of how to use EnergyStudio",
+        "Q\u0026A on the practical use of EnergyStudio"
+      ],
+      "notes_ko": [
+        "EnergyStudio 사용법 시연",
+        "EnergyStudio 실무활용 질의응답"
+      ],
+      "participant_count": 190,
+      "start_date": "2026-07-21",
+      "title_en": "EnergyStudio Training",
+      "title_ko": "EnergyStudio 사용법 교육",
+      "visible_in_CV": true
+    },
+    {
+      "audience_en": "Ministry of Land, Infrastructure and Transport, Korea Authority of Land \u0026 Infrastructure Safety, Korea Real Estate Board",
+      "audience_ko": "국토부, 국토안전관리원, 한국부동산원",
+      "category": "professional_training",
+      "end_date": "",
+      "location_en": "Hanwha Resort Haeundae (Busan)",
+      "location_ko": "한화리조트 해운대 (부산)",
+      "notes_en": [
+        ""
+      ],
+      "notes_ko": [
+        "EnergyStudio 2.0 소개 및 시연"
+      ],
+      "participant_count": 67,
+      "start_date": "2026-09-03",
+      "title_en": "Introduction to and Demonstration of EnergyStudio",
+      "title_ko": "EnergyStudio 소개 및 시연",
+      "visible_in_CV": true
+    }
+  ]
+}

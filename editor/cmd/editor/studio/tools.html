@@ -1,0 +1,277 @@
+<body class="cv-page">
+  <style id="roleStyles"></style>
+  <div id="reader" hidden>
+    <button onclick="show('ko')">KR</button
+    ><button onclick="show('en')">EN</button
+    ><button onclick="print()">PDF 인쇄</button>
+  </div>
+  <div id="tools">
+    <section id="actions">
+      <div class="line action-row">
+        <button id="undo">실행 취소</button><button id="redo">다시 실행</button>
+        <span class="divider"></span>
+        <button id="clean">배포본 내보내기</button
+        ><button id="pdf">인쇄 · PDF 저장</button>
+      </div>
+      <div class="line source-controls">
+        <span id="status" role="status">원본</span>
+        <button data-studio-init id="check">원본 확인</button>
+        <button data-studio-init id="reset">캐시 초기화</button>
+      </div>
+      <div id="msg" role="alert"></div>
+    </section>
+    <section>
+      <div id="update" hidden>
+        원본 변경됨 · 일치하지 않는 항목은 교체됩니다.
+        <button id="accept" class="primary">원본 업데이트</button>
+        <button id="keep">편집본 유지</button>
+      </div>
+      <div class="line" style="grid-template-columns: 76px 1fr 29px">
+        <div id="lang" role="group" aria-label="이력서 언어">
+          <button data-lang="ko" data-tip="국문">KR</button>
+          <button data-lang="en" data-tip="영문">EN</button>
+        </div>
+        <select id="theme"></select>
+        <button id="palette" aria-expanded="true" aria-controls="themeColors">테마 색상 편집</button>
+      </div>
+      <div class="line" style="grid-template-columns: auto 1fr 56px 12px">
+        <button id="view" aria-pressed="false">A4</button>
+        <input id="slider" type="range" min="55" max="130" step=".1" /><input
+          id="scale"
+          type="number"
+          min="55"
+          max="130"
+          step=".1"
+        />%
+      </div>
+      <div id="pages" class="line" hidden>
+        <b id="count"></b><button id="refresh">다시 나누기</button>
+      </div>
+    </section>
+    <section id="themeColors">
+      <h4>테마 색상<button id="resetColors">전체 복원</button></h4>
+      <div id="colorRows"></div>
+      <template id="colorRow">
+        <div class="line">
+          <label></label>
+          <input type="color" />
+          <input type="text" maxlength="7" spellcheck="false" autocomplete="off" />
+          <button>복원</button>
+        </div>
+      </template>
+    </section>
+    <section id="typography">
+      <h4>공통 서식</h4>
+      <table id="roleTable" aria-label="공통 서식">
+        <thead>
+          <tr>
+            <th scope="col">종류</th>
+            <th scope="col">글꼴</th>
+            <th scope="col">크기(pt)</th>
+            <th scope="col">색</th>
+            <th scope="col">복원</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <template id="roleRow">
+        <tr>
+          <th scope="row"></th>
+          <td>
+            <select data-field="roleFont">
+              <option value="">기본</option>
+              <option>맑은 고딕</option>
+              <option>바탕</option>
+              <option>돋움</option>
+              <option>Arial</option>
+              <option>Georgia</option>
+              <option>Times New Roman</option>
+              <option>Noto Sans KR</option>
+            </select>
+          </td>
+          <td>
+            <input
+              data-field="roleSize"
+              type="number"
+              min="5"
+              max="96"
+              step="0.01"
+            />
+          </td>
+          <td><input data-field="roleColor" type="color" /></td>
+          <td><button type="button">복원</button></td>
+        </tr>
+      </template>
+    </section>
+    <template id="selectionTools">
+      <button id="portrait" type="button" hidden>증명사진</button>
+      <div id="itemBar" class="pop" hidden>
+        <span class="count" id="itemCount" hidden></span>
+        <select id="level">
+          <option value="auto">항목</option>
+          <option value="group">소분류</option>
+          <option value="section">대분류</option>
+          <option value="detail">세부 항목</option>
+        </select>
+        <button id="add">추가</button><button id="copy">복제</button>
+        <span class="cut"></span>
+        <button id="drag">이동</button><button id="up">위</button
+        ><button id="down">아래</button>
+        <span class="cut"></span>
+        <button id="del">삭제</button>
+      </div>
+      <div id="textBar" class="pop" hidden>
+        <select id="font"></select>
+        <input id="size" type="number" min="5" max="96" step=".5" value="11" />
+        <button id="smaller">A−</button><button id="larger">A＋</button>
+        <span class="cut"></span>
+        <button id="bold"><b>B</b></button><button id="italic"><i>I</i></button>
+        <button id="underline"><u>U</u></button
+        ><button id="strike"><s>S</s></button>
+        <input id="color" type="color" value="#154eab" />
+        <button id="unformat">Tₓ</button>
+      </div>
+      <div id="photoBar" class="pop" hidden>
+        <div class="photo-actions">
+          <span class="count"></span>
+          <button id="caption">캡션</button>
+          <button id="replace">교체</button>
+          <button id="dup">복제</button>
+          <button id="lineUp">양쪽</button>
+          <button id="equalRow">높이 맞춤</button>
+          <span class="cut"></span>
+          <button id="arrangePhotos" aria-controls="alignmentPanel">
+            정렬
+          </button>
+          <button id="positionPhoto" aria-controls="positionPanel">
+            위치와 크기
+          </button>
+          <button id="cropPhoto" aria-controls="cropPanel">자르기</button>
+          <button id="lock" aria-pressed="true">비율 고정</button>
+          <button id="flip">좌우</button><button id="flipY">상하</button>
+          <button id="front">맨 앞</button><button id="back">맨 뒤</button>
+          <span class="cut"></span>
+          <button id="all">모두 선택</button>
+          <button id="removePic">삭제</button>
+        </div>
+        <div class="photo-panel" id="alignmentPanel" hidden>
+          <div id="icons"></div>
+          <label
+            >간격 px<input
+              id="spacing"
+              type="number"
+              value="12"
+              min="0"
+              max="120"
+          /></label>
+        </div>
+        <div class="photo-panel" id="positionPanel" hidden>
+          <label>X<input id="px" type="number" min="0" step="0.1" /></label>
+          <label>Y<input id="py" type="number" min="0" step="0.1" /></label>
+          <label
+            >너비 %<input id="width" type="number" min="5" max="100" step=".5"
+          /></label>
+          <label>회전 °<input id="angle" type="number" step="1" /></label>
+        </div>
+        <div class="photo-panel" id="cropPanel" hidden>
+          <label
+            >확대<input id="crop" type="range" min="100" max="400"
+          /></label>
+          <label>가로<input id="cx" type="range" min="0" max="100" /></label>
+          <label>세로<input id="cy" type="range" min="0" max="100" /></label>
+          <button id="resetPic">원본 비율</button>
+          <button id="fit">채우기 / 맞춤</button>
+        </div>
+      </div>
+    </template>
+    <section id="batch">
+      <h4>사진 공통 서식<span>px</span></h4>
+      <div class="line" style="grid-template-columns: 1fr 30px 1fr">
+        <label
+          >선 두께<input
+            id="bw"
+            type="number"
+            min="0"
+            max="20"
+            step=".5"
+            value="0" /></label
+        ><input id="bc" type="color" value="#abb4c2" /><label
+          >둥글기<input id="radius" type="number" min="0" max="100" value="0"
+        /></label>
+      </div>
+      <div
+        class="line"
+        style="grid-template-columns: repeat(2, minmax(0, 1fr))"
+      >
+        <label
+          >위 여백<input
+            id="above"
+            type="number"
+            min="0"
+            max="300"
+            value="10" /></label
+        ><label
+          >아래 여백<input
+            id="below"
+            type="number"
+            min="0"
+            max="300"
+            value="10"
+        /></label>
+      </div>
+      <h4>캡션</h4>
+      <div class="line" style="grid-template-columns: 1fr 76px 30px">
+        <select id="cf">
+          <option value="inherit">본문 글꼴</option>
+          <option>맑은 고딕</option>
+          <option>바탕</option>
+          <option>Georgia</option>
+          <option>Arial</option></select
+        ><select id="ca">
+          <option value="center">가운데</option>
+          <option value="left">왼쪽</option>
+          <option value="right">오른쪽</option></select
+        ><input id="cc" type="color" value="#46566a" />
+      </div>
+      <div
+        class="line"
+        style="grid-template-columns: repeat(2, minmax(0, 1fr))"
+      >
+        <label
+          >크기 pt<input
+            id="cs"
+            type="number"
+            min="5"
+            max="48"
+            step=".5"
+            value="9" /></label
+        ><label
+          >간격 px<input id="gap" type="number" min="0" max="60" value="5"
+        /></label>
+      </div>
+      <select id="weight">
+        <option value="400">보통</option>
+        <option value="700">굵게</option>
+      </select>
+    </section>
+  </div>
+
+  <dialog id="ask">
+    <div></div>
+    <form method="dialog">
+        <button value="cancel">취소</button
+      ><button value="ok">확인</button>
+    </form>
+  </dialog>
+  <template id="ko"></template><template id="en"></template>
+  <main>
+    <article
+      id="cv-paper"
+      class="cv-paper"
+      data-cv-template="original"
+    ></article>
+  </main>
+  <script type="application/json" id="studio-colors">
+    {}
+  </script>
+</body>

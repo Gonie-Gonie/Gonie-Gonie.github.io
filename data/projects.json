@@ -1,0 +1,337 @@
+[
+  {
+    "end_date": "2026-11-30",
+    "funder_en": "Korea Real Estate Board",
+    "funder_ko": "한국부동산원",
+    "media": [],
+    "notes_en": [
+      "Simulation-Based Separation of the Direct Effects (Performance Improvement) and Indirect Effects (Climate Change and Changes in Usage Patterns) of Green Remodeling in 900 Real-World Buildings"
+    ],
+    "notes_kr": [
+      "900개 그린리모델링 기 완료 건축물의 직접 효과 (성능 개선) 와 간접 효과 (기후 변화, 사용 행태 변화) 를 시뮬레이션으로 분리"
+    ],
+    "start_date": "2026-09-01",
+    "theme": "retrofit",
+    "title_en": "Building retrofit assessment via simulation",
+    "title_ko": "그린리모델링 성과평가를 위한 시뮬레이션",
+    "visible_in_CV": true
+  },
+  {
+    "end_date": "2027-07-26",
+    "funder_en": "Gyeonggido Office of Education",
+    "funder_ko": "경기도교육청",
+    "media": [
+      {
+        "src": "project-20260727-research-on-energy-efficiency-measures-for-carbo-01.png",
+        "caption_en": "Project workflow",
+        "caption_ko": "과업 프로세스"
+      }
+    ],
+    "notes_en": [
+      "Identification of school buildings among the 2,600 in Gyeonggi-do that should be prioritized for energy-related facility performance improvements, and proposal of cost-effective combinations of energy conservation measures.",
+      "Development of representative real-world energy models and school-specific calibration; simulation of energy savings for all possible combinations of energy conservation measures across all 2,600 schools in Gyeonggi-do."
+    ],
+    "notes_kr": [
+      "경기도 내 2,600개 학교 건축물 중 에너지 측면의 시설 성능 개선이 우선적으로 이뤄져야 하는 건축물을 선별하고, 비용 대비 개선 성능이 우수한 기술 요소 조합을 제시",
+      "대표 실 에너지 모델 개발 및 학교별 보정, 조합으로 경기도 내 2,600개 모든 학교, 가능한 모든 기술 요소 조합에 대한 에너지 감축량을 시뮬레이션으로 제시"
+    ],
+    "start_date": "2026-07-27",
+    "theme": "retrofit",
+    "title_en": "Research on Energy-Efficiency Measures for Carbon-Neutral School Facilities",
+    "title_ko": "탄소중립 학교시설 에너지 효율화 방안 연구용역",
+    "visible_in_CV": true
+  },
+  {
+    "end_date": "2027-03-31",
+    "funder_en": "Korea Authority of Land \u0026 Infrastructure Safety",
+    "funder_ko": "국토안전관리원",
+    "media": [],
+    "notes_en": [
+      "Engine Enhancement for the Energy Performance Simulator (EnergyStudio) for Green Remodeling: Addition of Various Equipment, Modeling of Complex Systems, and Support for Building Use-Profile Input, etc.",
+      "Develop EnergyStudio input standards and provide training (13 sessions held as of December 2026, with over 500 participants in total); establish a framework in preparation for legislation."
+    ],
+    "notes_kr": [
+      "그린리모델링을 위한 에너지 성능 시뮬레이터 (EnergyStudio)의 엔진 고도화: 각종 설비 추가, 복합 설비 모델링, 용도프로필 입력 지원 등",
+      "EnergyStudio 입력기준 마련 및 교육 ('26.12. 기준 13회, 연인원 500명 이상 진행), 법제화 대비 체계구축"
+    ],
+    "start_date": "2026-05-19",
+    "theme": "building-energy-simulation",
+    "title_en": "Enhancement, Operational Management, and Wider Dissemination of an Energy and Greenhouse Gas Simulator for Existing Buildings",
+    "title_ko": "기존 건축물의 에너지·온실가스 시뮬레이터 고도화·운영관리 및 저변확산",
+    "visible_in_CV": true
+  },
+  {
+    "end_date": "2025-10-31",
+    "funder_en": "Korea Real Estate Board",
+    "funder_ko": "한국부동산원",
+    "media": [
+      {
+        "src": "project-GRevaluationYear1-process.png",
+        "caption_en": "Analysis of three conditions before and after green remodeling",
+        "caption_ko": "그린리모델링 전후 3가지 조건분석"
+      },
+      {
+        "src": "project-GRevaluationYear1-analysis.png",
+        "caption_en": "Analysis with and without accounting for operational characteristics",
+        "caption_ko": "운영특성 반영 여부를 고려한 분석"
+      }
+    ],
+    "notes_en": [
+      "Development of EnergyPlus models and simulation for 686 buildings that had completed green remodeling (based on the EnergyStudio engine)",
+      "Use dynamic simulation to separate the effects of the green remodeling project itself from those of climate and operational characteristics on changes in energy use before and after the retrofit."
+    ],
+    "notes_kr": [
+      "686개 그린리모델링 기 완료 건축물의 EnergyPlus 모델 구축 (EnergyStudio 엔진 기반) 및 시뮬레이션",
+      "동적 시뮬레이션을 활용, 그린리모델링 전후 에너지사용량 변화 중 실제 사업에 의한 효과와 기후 및 운영특성에 의한 효과를 분리"
+    ],
+    "start_date": "2025-06-17",
+    "theme": "retrofit",
+    "title_en": "Data Collection and Dynamic Simulation Analysis for Evaluating Green Remodeling Performance",
+    "title_ko": "그린리모델링 성과평가를 위한 데이터 수집 및 동적 시뮬레이션 분석",
+    "visible_in_CV": true
+  },
+  {
+    "end_date": "2025-12-31",
+    "funder_en": "Korea Authority of Land \u0026 Infrastructure Safety",
+    "funder_ko": "국토안전관리원",
+    "media": [
+      {
+        "src": "project-simulatorPrototype-engineConcept.png",
+        "caption_en": "Role and structure of the simulation engine",
+        "caption_ko": "시뮬레이션 엔진의 역할과 구조"
+      }
+    ],
+    "notes_en": [
+      "Development of a user-friendly dynamic building-energy simulation engine specialized for green-remodeling projects (EPlusSimple)",
+      "Developed and validated a framework for simplifying EnergyPlus, a globally recognized dynamic simulation engine, across domains including geometry, building systems, profiles, and envelope constructions (e.g., simulated 5,400 office buildings in Seoul to validate errors associated with geometry simplification).",
+      "Develop a system for implementing EnergyPlus-based dynamic simulations in EnergyStudio using Excel inputs alone (Excel sheets, a Python conversion module, and a desktop application for running simulations and displaying results)"
+    ],
+    "notes_kr": [
+      "그린리모델링 사업 특화, 사용자 편의적인 건물 에너지 동적 시뮬레이션 프로그램(EnergyStudio) 개발",
+      "전세계적으로 공인받는 동적 시뮬레이션 엔진 EnergyPlus를 형상, 설비, 프로필, 구조체 등 각 영역에서 간소화하는 체계 개발 및 검증 (예: 서울시 5,400개소 사무실 건물을 시뮬레이션하여 형상 간소화 방식의 오차 검증 진행)",
+      "엑셀 입력만으로 EnergyStudio를 이용하여 EnergyPlus기반 동적시뮬레이션을 구현하는 체계 개발 (엑셀 시트, 변환 Python 모듈, 실행 및 결과표출 window app)"
+    ],
+    "start_date": "2024-07-24",
+    "theme": "building-energy-simulation",
+    "title_en": "Development of a Prototype Energy and Greenhouse Gas Simulator for Existing Buildings",
+    "title_ko": "기존 건축물 에너지·온실가스 시뮬레이터 프로토타입 개발",
+    "visible_in_CV": true
+  },
+  {
+    "end_date": "2025-03-31",
+    "funder_en": "Samsung C\u0026T",
+    "funder_ko": "삼성물산",
+    "media": [
+      {
+        "src": "project-20240501-development-of-an-integrated-energy-optimization-01.png",
+        "caption_en": "Modeling and Simulation of the Combined Effects of Waste Heat Recovery Systems",
+        "caption_ko": "폐열회수시스템의 복합 효과를 모델링 및 시뮬레이션"
+      },
+      {
+        "src": "project-20240501-development-of-an-integrated-energy-optimization-02.png",
+        "caption_en": "Optimization results that vary with outdoor air conditions",
+        "caption_ko": "외기 조건에 따라 달라지는 최적화 결과"
+      }
+    ],
+    "notes_en": [
+      "Developed a node-based Python simulation module for defining and connecting various systems (chillers, coils, heat exchangers, cooling towers, pumps, etc.).",
+      "Development of modeling and optimization technologies for a waste heat recovery system that connects waste heat from refrigeration systems operating during winter to a hot-water coil",
+      "Refine model-based system optimization results using rule-based algorithms to make them easier for operators to understand.",
+      "Field demonstration of an outdoor air conditioner control strategy at an actual semiconductor plant"
+    ],
+    "notes_kr": [
+      "여러가지 시스템 (냉동기, 코일, 열교환기, 냉각탑, 펌프 등) 을 정의하고 연결 가능한 노드 기반 시뮬레이션 Python 모듈 개발",
+      "겨울철에도 가동하는 냉동계통의 폐열을 온수코일에 연결하는 폐열회수시스템 모델링 및 최적화 기술 개발",
+      "모델 기반 시스템 최적화 결과를 운영자가 쉽게 이해할 수 있도록 규칙 기반 알고리즘으로 정제",
+      "실제 반도체 공장에서 외기조화기 제어 방식 실증"
+    ],
+    "start_date": "2024-05-01",
+    "theme": "hvac-modeling-control",
+    "title_en": "Development of an Integrated Energy Optimization Simulator for DS FAB UT Systems",
+    "title_ko": "DS FAB UT시스템 통합에너지 최적화 시뮬레이터 개발",
+    "visible_in_CV": true
+  },
+  {
+    "end_date": "2024-12-31",
+    "funder_en": "Korea Authority of Land \u0026 Infrastructure Safety",
+    "funder_ko": "국토안전관리원",
+    "media": [
+      {
+        "src": "project-20240311-advancement-of-methods-for-estimating-greenhouse-01.png"
+      },
+      {
+        "src": "project-CO2coeffYear2-simulation-process.png",
+        "caption_en": "Development of a greenhouse-gas reduction-factor database through 13.3 billion simulations",
+        "caption_ko": "133억회 시뮬레이션을 통한 온실가스 감축계수 DB 구축"
+      },
+      {
+        "src": "project-CO2coeffYear2-excel-panel.png",
+        "caption_en": "Excel-based reduction-factor database and lookup and analysis tool",
+        "caption_ko": "엑셀기반 감축계수 DB 및 조회/분석 도구"
+      }
+    ],
+    "notes_en": [
+      "Classification of public buildings nationwide and selection of representative buildings",
+      "Calculation of 13 million greenhouse-gas reduction factors by building type and energy-efficiency-measure combination",
+      "Development of an application framework for simplifying, visualizing, and querying reduction factors"
+    ],
+    "notes_kr": [
+      "전국 공공건축물 분류 및 대표건물 산정",
+      "건물 유형별, 요소기술 조합별 온실가스 감축계수 (1300만개) 산정",
+      "감축계수 간략화, 시각화, 조회 도구 등 활용기반 구축"
+    ],
+    "start_date": "2024-03-11",
+    "theme": "retrofit",
+    "title_en": "Advancement of Methods for Estimating Greenhouse Gas Reduction Factors and Evaluating Emissions through Remodeling",
+    "title_ko": "리모델링을 통한 온실가스 감축계수 산정 및 배출량 평가 방안 마련 고도화",
+    "visible_in_CV": true
+  },
+  {
+    "end_date": "2023-12-29",
+    "funder_en": "Samsung C\u0026T",
+    "funder_ko": "삼성물산",
+    "media": [
+      {
+        "src": "project-20230522-development-of-optimization-technology-for-ds-fa-01.png",
+        "caption_en": "Node-based HVAC system simulation module (Python-based)",
+        "caption_ko": "노드 기반 HVAC 시스템 시뮬레이션 모듈 (Python 기반)"
+      }
+    ],
+    "notes_en": [
+      "Developed a Python module for node-based simulation that enables users to define and connect various systems (chillers, coils, heat exchangers, cooling towers, pumps, etc.).",
+      "Establish baseline values for energy use, greenhouse gas emissions, and costs by virtually applying control logic to a model under design conditions.",
+      "Analysis and optimization of alternative operating strategies for outdoor air conditioners, and quantification of energy, greenhouse gas, and cost savings"
+    ],
+    "notes_kr": [
+      "여러가지 시스템 (냉동기, 코일, 열교환기, 냉각탑, 펌프 등) 을 정의하고 연결 가능한 노드 기반 시뮬레이션 Python 모듈 개발",
+      "설계조건에서의 제어 로직을 모델을 이용하여 가상 적용하여 에너지, 온실가스, 비용의 기준값 산정",
+      "외기조화기 운영의 대안분석, 최적화 및 에너지, 온실가스, 비용 감축효과 정량화 (1달 실증에서 14억 비용저감효과 확인)"
+    ],
+    "start_date": "2023-05-22",
+    "theme": "hvac-modeling-control",
+    "title_en": "Development of Optimization Technology for DS FAB UT Systems",
+    "title_ko": "DS FAB UT시스템 최적화 기술 개발",
+    "visible_in_CV": true
+  },
+  {
+    "end_date": "2023-07-31",
+    "funder_en": "Korea Authority of Land \u0026 Infrastructure Safety",
+    "funder_ko": "국토안전관리원",
+    "media": [
+      {
+        "caption_en": "Optimization of an ANN model to develop a surrogate model and calculate greenhouse gas reduction factors",
+        "caption_ko": "ANN 모델을 최적화하여 대리모델을 구성하고, 온실가스 감축계수를 산정하는 과정",
+        "src": "project-20221210-development-of-methods-for-estimating-greenhouse-01.png"
+      },
+      {
+        "src": "project-20221210-development-of-methods-for-estimating-greenhouse-02.png",
+        "caption_en": "Pre- and post-green remodeling GHG emissions and reductions calculated for six building use types",
+        "caption_ko": "6개 용도별로 산정된 그린리모델링 전후 온실가스 배출량 및 감축량"
+      }
+    ],
+    "notes_en": [
+      "Estimated greenhouse gas reductions for 384 combinations of five energy conservation measures (ECMs) applied to 1,152 public building types across six use categories, using EnergyPlus simulations and an ANN surrogate model (calculated 440,000 coefficients).",
+      "Optimize the configuration of ANN surrogate models for each building model using Bayesian optimization."
+    ],
+    "notes_kr": [
+      "6개 용도 1,152개 건물 유형별 공공건축물에 5가지 요소기술을 조합하여 384가지 적용하였을 때 온실가스 감축량을 EnergyPlus 시뮬레이션 및 ANN 대리모델을 이용하여 산정 (44만개 계수 산정)",
+      "베이지안 최적화 방법을 이용하여 각 건물 모델별 ANN 대리모델의 구성 최적화"
+    ],
+    "start_date": "2022-12-10",
+    "theme": "retrofit",
+    "title_en": "Development of Methods for Estimating Greenhouse Gas Reduction Factors and Evaluating Emissions through Green Remodeling in the Building Sector",
+    "title_ko": "건물부문 그린리모델링을 통한 온실가스 감축계수 산정 및 배출량 평가 방안 마련",
+    "visible_in_CV": true
+  },
+  {
+    "end_date": "2022-12-31",
+    "funder_en": "Samsung C\u0026T",
+    "funder_ko": "삼성물산",
+    "media": [
+      {
+        "src": "project-20220516-development-of-a-ut-system-optimization-simulato-01.png",
+        "caption_en": "Total energy savings in air handling units with multiple chilled- and hot-water coils through preventing overlapping coil operation and optimizing load sharing.",
+        "caption_ko": "다수 냉온수 코일이 배치된 공조기에서 코일간 중복운전 방지와 부하분담 최적화로 총 에너지 저감"
+      }
+    ],
+    "notes_en": [
+      "Development of physics-based and AI-based simulation models for a complex outdoor air conditioner with multiple chilled- and hot-water coils and both purified-water and steam humidification systems.",
+      "Load-sharing optimization considering the efficiency and cost of the heat source system for each coil"
+    ],
+    "notes_kr": [
+      "복수의 냉수, 온수 코일들과 정수, 스팀 가습 시스템이 혼합된 복합 외기조화기의 물리식 및 AI 기반 시뮬레이션 모델 개발",
+      "각 코일별 열원시스템의 효율을 고려한 부하분담 최적화"
+    ],
+    "start_date": "2022-05-16",
+    "theme": "hvac-modeling-control",
+    "title_en": "Development of a UT System Optimization Simulator",
+    "title_ko": "UT System optimizing simulator 개발",
+    "visible_in_CV": true
+  },
+  {
+    "end_date": "2024-08-31",
+    "funder_en": "Korea Energy Agency",
+    "funder_ko": "한국에너지공단",
+    "media": [
+      {
+        "src": "project-20210801-establishment-of-a-foundation-for-performance-ev-01.png",
+        "caption_en": "Results of approximating the dynamic simulation of an underfloor heating system using a linear system",
+        "caption_ko": "바닥난방 시스템의 동적 시뮬레이션을 선형시스템으로 근사한 결과"
+      },
+      {
+        "src": "project-20210801-establishment-of-a-foundation-for-performance-ev-02.png",
+        "caption_en": "Validation of linear system models",
+        "caption_ko": "선형시스템 모델의 검증"
+      }
+    ],
+    "notes_en": [
+      "Developed a simplified linear model of dynamic simulation results for floor-heating systems based on 2,500 sample simulations, using sensitivity analysis to identify key variables and representative building geometry modeling.",
+      "Development of a method for using a dynamic simulation model (EnergyPlus) in an ISO 13790-based assessment tool using a simplified machine learning model (ANN)"
+    ],
+    "notes_kr": [
+      "민감도 분석(주요변수 추출)과 대표건물 형상 모델링을 통해 바닥난방 시스템의 동적 시뮬레이션 결과(2,500개 샘플 시뮬레이션)를 간소한 선형 모델로 개발",
+      "간이 기계학습 모델(ANN)을 이용하여 동적 시뮬레이션 모델(EnergyPlus)를 ISO 13790 기반의 평가도구에서 활용하는 방법 개발"
+    ],
+    "start_date": "2021-08-01",
+    "theme": "building-energy-simulation",
+    "title_en": "Establishment of a Foundation for Performance Evaluation of the Korean Building Energy-Efficiency Rating System",
+    "title_ko": "한국형 건축물 에너지효율등급 성능평가 기반구축",
+    "visible_in_CV": true
+  },
+  {
+    "end_date": "2021-08-31",
+    "funder_en": "Ministry of Trade, Industry and Resources",
+    "funder_ko": "산업통상자원부",
+    "media": [
+      {
+        "src": "project-PRISM-predictionmap.mp4",
+        "poster": "project-PRISM-predictionmap-poster.jpg",
+        "caption_en": "Workplane illuminance prediction and dimming control of 12 lights",
+        "caption_ko": "작업면 조도 예측 및 12개 조명의 디밍 제어"
+      },
+      {
+        "src": "project-20200301-development-of-a-light-hvac-energy-optimization-02.png",
+        "caption_en": "Six Lighting Control Algorithms Using AI-Based Probabilistic Prediction Models and Optimization Techniques",
+        "caption_ko": "AI기반 확률적 예측모델과 최적화 기법을 사용한 6개 조명 제어 알고리즘"
+      },
+      {
+        "src": "project-20200301-development-of-a-light-hvac-energy-optimization-03.png",
+        "caption_en": "Optimal Control of Heating and Cooling Systems Using AI Predictive Models",
+        "caption_ko": "AI 예측모델을 활용한 공조(냉난방)시스템 최적제어"
+      }
+    ],
+    "notes_en": [
+      "Developed a technology for estimating natural daylight illuminance across the work plane of a factory building (87 m × 22.5 m) using a Gaussian process model and only one sensor",
+      "Developed and demonstrated a technology to minimize lighting energy use by using estimated daylight illuminance to control six lighting groups ON/OFF (12.3% reduction)"
+    ],
+    "notes_kr": [
+      "Gaussian Process 모델을 이용하여 최소한의 센서(1개)만으로 공장 건물 작업면(87m × 22.5m) 의 자연채광 조도를 추정하는 기술 개발",
+      "추정된 자연채광 조도를 활용, 6개 조명 그룹을 ON/OFF 제어하여 조명에너지사용량을 최소화하는 기술 개발 및 실증 (12.3% 저감)"
+    ],
+    "start_date": "2020-03-01",
+    "theme": "daylighting-lighting-control",
+    "title_en": "Development of a LIGHT–HVAC Energy Optimization System and Business Model",
+    "title_ko": "LIGHT–HVAC 에너지최적화 시스템 및 BM 개발",
+    "visible_in_CV": true
+  }
+]
